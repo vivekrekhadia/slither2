@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slither Clone</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="loginOverlay">
+      <div class="login-box">
+        <h1>SLITHER CLONE</h1>
+        <input type="text" id="nicknameInput" placeholder="Enter Nickname" maxlength="15" />
+        <button id="playBtn">PLAY</button>
+        <div class="instructions">
+          Move with MOUSE<br />
+          Hold CLICK to Sprint
+        </div>
+      </div>
+    </div>
+
+    <div id="uiOverlay">
+      <div id="scoreBoard">Length: <span id="scoreVal">0</span></div>
+      <div id="leaderboard">
+        <h3>Leaderboard</h3>
+        <ul id="leaderList"></ul>
+      </div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>

@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #0d1117; /* Dark background */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+canvas {
+  display: block;
+}
+
+#loginOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85); /* Semi-transparent overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.login-box {
+  text-align: center;
+  background: #161b22;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 255, 100, 0.2);
+  border: 1px solid #30363d;
+}
+
+.login-box h1 {
+  margin-top: 0;
+  color: #00ff88;
+  text-shadow: 0 0 10px #00ff88;
+  font-size: 3rem;
+  margin-bottom: 30px;
+}
+
+#nicknameInput {
+  padding: 12px 20px;
+  font-size: 1.2rem;
+  border-radius: 25px;
+  border: 2px solid #30363d;
+  background: #0d1117;
+  color: white;
+  outline: none;
+  text-align: center;
+  width: 250px;
+  margin-bottom: 20px;
+  transition: border-color 0.3s;
+}
+
+#nicknameInput:focus {
+  border-color: #00ff88;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+#playBtn {
+  padding: 12px 40px;
+  font-size: 1.2rem;
+  background: #00ff88;
+  color: #0d1117;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition:
+    transform 0.1s,
+    box-shadow 0.3s;
+}
+
+#playBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.6);
+}
+
+.instructions {
+  margin-top: 20px;
+  color: #8b949e;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+#uiOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* Let clicks pass through to canvas */
+  display: none; /* Hidden until play starts */
+}
+
+#scoreBoard {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px black;
+}
+
+#leaderboard {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  border-radius: 8px;
+  min-width: 150px;
+}
+
+#leaderboard h3 {
+  margin: 0 0 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 5px;
+  text-align: center;
+  color: #c9d1d9;
+}
+
+#leaderList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #c9d1d9;
+  font-size: 0.9rem;
+}
+
+#leaderList li {
+  margin-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+}
